@@ -1,20 +1,19 @@
-<!-- ===================== HEADER ===================== -->
-<h1 align="center">👋 Hi, I'm <span style="color:#4dabf7;">Yohanis Tasfa</span></h1>
-
-<h3 align="center">MERN Stack Developer</h3>
-
-<!-- ===================== MOVING TEXT ===================== -->
+<!-- ===================== HEADER (TYPING) ===================== -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?
-  font=Fira+Code
-  &size=28
-  &pause=1000
-  &color=4DADF7
-  &center=true
-  &vCenter=true
-  &width=600
-  &lines=MERN+Stack+Developer;Building+Modern+Web+Applications;Frontend+%7C+Backend+%7C+APIs" />
+  <img 
+    src="https://readme-typing-svg.demolab.com?
+    font=Fira+Code
+    &size=36
+    &pause=1000
+    &color=4DADF7
+    &center=true
+    &vCenter=true
+    &width=800
+    &lines=👋+Hi,+I'm+Yohanis+Tasfa;MERN+Stack+Developer"
+    alt="Typing SVG"
+  />
 </p>
+
 
 ---
 
@@ -67,11 +66,12 @@
 ## 📫 Connect With Me
 
 <p align="center">
-  <a href="https://github.com/YohanisTasfa">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
+  <a href="mailto:yohanistasfa@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
   <a href="https://linkedin.com">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin"/>
   </a>
 </p>
+
 
