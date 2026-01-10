@@ -1,23 +1,20 @@
-<!-- ===================== HEADER (TYPING) ===================== -->
-<p align="center">
-  <img 
-    src="https://readme-typing-svg.demolab.com?
-    font=Fira+Code
-    &size=36
-    &pause=1000
-    &color=4DADF7
-    &center=true
-    &vCenter=true
-    &width=800
-    &lines=👋+Hi,+I'm+Yohanis+Tasfa;MERN+Stack+Developer"
+<!-- ===================== HEADER ===================== -->
+<h1 align="center">
+  <img
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=42&pause=1000&color=4DADF7&center=true&vCenter=true&width=900&lines=Yohanis+Tasfa;MERN+Stack+Developer"
     alt="Typing SVG"
   />
-</p>
+</h1>
 
+<p align="center" style="color:#4DADF7; font-size:18px;">
+  Full-Stack Web Developer | MongoDB • Express • React • Node.js
+</p>
 
 ---
 
+<!-- ===================== ABOUT ME ===================== -->
 ## 🧑‍💻 About Me
+
 - 🌱 Full-Stack **MERN Developer**
 - 💻 Passionate about **scalable web applications**
 - ⚙️ Focused on **clean code & performance**
@@ -25,10 +22,10 @@
 
 ---
 
+<!-- ===================== LANGUAGES & TOOLS ===================== -->
 ## 🛠️ Languages & Tools
 
 <p align="center">
-  <!-- MERN -->
   <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white"/>
   <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white"/>
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
@@ -36,7 +33,6 @@
 </p>
 
 <p align="center">
-  <!-- Other Tools -->
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
   <img src="https://img.shields.io/badge/Redux-593D88?style=for-the-badge&logo=redux&logoColor=white"/>
@@ -51,27 +47,30 @@
 
 ---
 
+<!-- ===================== GITHUB STATS ===================== -->
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YohanisTasfa&show_icons=true&theme=tokyonight" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YohanisTasfa&layout=compact&theme=tokyonight" />
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=YohanisTasfa&show_icons=true&theme=tokyonight"
+    height="170"
+  />
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=YohanisTasfa&layout=compact&theme=tokyonight"
+    height="170"
+  />
 </p>
 
 ---
 
+<!-- ===================== CONNECT ===================== -->
 ## 📫 Connect With Me
 
 <p align="center">
-  <a href="mailto:yohanistasfa@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+  <a href="https://github.com/YohanisTasfa">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
   </a>
-  <a href="https://linkedin.com">
+  <a href="https://www.linkedin.com">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin"/>
   </a>
 </p>
-
-
