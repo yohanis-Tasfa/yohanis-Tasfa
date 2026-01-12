@@ -1,13 +1,13 @@
 <!-- ===================== HEADER ===================== -->
 <h1 align="center">
   <img
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=42&pause=1000&color=4DADF7&center=true&vCenter=true&width=900&lines=HI+I'M+YOHANIS+TASFA;MERN+Stack+Developer"
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=42&pause=1000&color=4DADF7&center=true&vCenter=true&width=900&lines=HI+I'M+YOHANIS+TASFA;FULL+SACK+(MERN)+Developer"
     alt="Typing SVG"
   />
 </h1>
 
 <p align="center" style="color:#4DADF7; font-size:18px;">
-  Full-Stack Web Developer | React • Node.js  • Express • MongoDB
+  Full-Stack(MERN) Developer | React • Node.js  • Express • MongoDB
 </p>
 
 ---
